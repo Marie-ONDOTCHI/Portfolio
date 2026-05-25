@@ -292,6 +292,9 @@
   .w-32 {
     width: calc(var(--spacing) * 32);
   }
+  .w-fit {
+    width: fit-content;
+  }
   .w-full {
     width: 100%;
   }
@@ -436,6 +439,9 @@
   }
   .border-white {
     border-color: var(--color-white);
+  }
+  .bg-amber-200 {
+    background-color: var(--color-amber-200);
   }
   .bg-black {
     background-color: var(--color-black);
@@ -648,6 +654,11 @@
   .md\:text-justify {
     @media (width >= 48rem) {
       text-align: justify;
+    }
+  }
+  .md\:text-left {
+    @media (width >= 48rem) {
+      text-align: left;
     }
   }
   .lg\:mx-15 {
